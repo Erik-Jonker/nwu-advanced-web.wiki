@@ -31,16 +31,21 @@ There are different types of conventions, everyone has their own preference. Thi
 
 ## Relationships
 > Imagine a picnic by a river in the woods where there are bears. The river has fish and bears eat fish. Bears can also scare the picnic-goers by crashing the picnic
-*  **Entities** - 
-  Bear
-  Picnic
-  Fish
+*  **Entities**
+
+      - Bear
+
+      - Picnic
+
+      - Fish
+
 *  **One-to-many:**
 One bear crashes many picnics
+
+One fish type can be eaten at many picnics
+
 *  **Many-to-many** (bridge entity) 
 Many types of bears eat many types of fish - each entry should be unique
 
-
-
-
 ## ERD
+
