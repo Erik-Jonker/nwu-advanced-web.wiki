@@ -1,36 +1,36 @@
 ## Week 1
 ### Assignment
-### Answer
+### Solution
 ## Week 2
 ### Assignment
-### Answer
+### Solution
 ## Week 3
 ### Assignment
-### Answer
+### Solution
 ## Week 4
 ### Assignment
-### Answer
+### Solution
 ## Week 5
 ### Assignment
-### Answer
+### Solution
 ## Week 6
 ### Assignment
-### Answer
+### Solution
 ## Week 7
 ### Assignment
-### Answer
+### Solution
 ## Week 8
 ### Assignment
-### Answer
+### Solution
 ## Week 9
 ### Assignment
-### Answer
+### Solution
 ## Week 10
 ### Assignment
-### Answer
+### Solution
 ## Week 11
 ### Assignment
-### Answer
+### Solution
 ## Week 12
 ### Assignment
-### Answer
+### Solution
