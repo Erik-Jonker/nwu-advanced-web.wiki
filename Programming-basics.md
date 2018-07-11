@@ -163,6 +163,41 @@ $i++;
 ```
 
 ### While loop
+> We will rarely use these as for-loops are sufficient. _A for loop is a glorified while loop_
+```php
+$number = 1; 
+
+while($number <= 5) {
+    echo "The number is: $number <br>";
+    $number++;
+} 
+```
 ### Function
+```php
+public function addAllAges()
+{
+   $ages = [5,2,5,2,64,32];
+   $sumOfAges = 0;
+   for($i = 0; $i < count($ages); $i++)
+   {
+      $sumOfAges = $sumOfAges + $ages[$i]; //Take the current "allAges" value and add the new value to it
+   }
+
+   echo "All ages summed: " . $sumOfAges; // All ages summed: 110
+}
+```
 ### Function with parameters
-### Function with return value
+> Note the difference, now the function gets a parameter with the array values
+```php
+$ages = [5,2,5,2,64,32];
+public function addAllAges($ages)
+{   
+   $sumOfAges = 0;
+   for($i = 0; $i < count($ages); $i++)
+   {
+      $sumOfAges = $sumOfAges + $ages[$i]; //Take the current "allAges" value and add the new value to it
+   }
+
+   echo "All ages summed: " . $sumOfAges; // All ages summed: 110
+}
+```
