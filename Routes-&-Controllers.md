@@ -1,7 +1,7 @@
 ### Declaring routes:
 Routes are used mainly for two reasons:
 1. To page in the website  
-2. To send-and-retrieve data to-and-from controllers using HTTP requests.
+2. To send-and-retrieve data to-and-from controllers using HTTP requests.  
    _Read more on HTTP requests: https://www.w3schools.com/tags/ref_httpmethods.asp_
 
 > Inside web.php
@@ -36,6 +36,18 @@ class HomeController extends Controller
     public function getHomePage()
     {
         return view('home'); //this will return the page resources/views/home.blade.php
+    }
+}
+```
+**To return a new page with data**
+```php
+//inside HomeController.php
+class HomeController extends Controller
+{
+    public function getHomePage()
+    {
+        return view('home',['brands'=>['Toyota', 'Mercedes', 'Ford', 'VW']]); 
+        //this will return the page resources/views/home.blade.php with the brand data
     }
 }
 ```
