@@ -48,4 +48,4 @@ One fish type can be eaten at many picnics
 Many types of bears eat many types of fish - each entry should be unique
 
 ## ERD
-
+![bearspicnincs.png](https://github.com/Erik-Jonker/webdesign2/blob/master/bearspicnics.png)
