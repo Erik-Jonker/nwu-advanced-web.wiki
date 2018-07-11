@@ -32,7 +32,13 @@ Comments are normally used to explain what a certain piece of code does
 echo $variable
 echo "Hello World"
 ```
-
+**Concatenate a string and variable:** 
+> Don't be tempted to use a "+" instead of a "."
+```php
+$var1 = "Hello";
+$var2 = "world";
+echo $var1 . " awesome " . $var2 . "!"; // Hello awesome world!
+```
 
 ### Arrays and array types (indices start at 0)
 #### Array
@@ -70,6 +76,58 @@ echo $cars['Amarok']['mileage'];  //4563245
 var_dump($cars); //Will display the entire array with the sub array
 ```
 ### If statement
+```php
+$age = 20;
+if($age >= 20)
+{
+   echo "You are older than 19";
+}
+```
+**OR statement**
+```php
+$age = 20;
+$height = 1.8;
+if($age > 20 || $height < 1)
+{
+   echo "You are older than 20 or you are shorter than 1 meter";
+}
+```
+**AND statement**
+```php
+$age = 20;
+$height = 1.8;
+if($age > 20 && $height < 1)
+{
+   echo "You are older than 20 and shorter than 1 meter";
+}
+```
+**ELSE statement**
+```php
+$age = 20;
+$height = 1.8;
+if($age > 20)
+{
+   echo "You are older than 20";
+}
+else
+{
+   echo "You are 20 or younger";
+}
+```
+**ELSE IF statement**
+```php
+$age = 20;
+$height = 1.8;
+if($age >= 25)
+{
+   echo "You are 25 or older";
+}
+else if($age < 25 && $age > 15)
+{
+   echo "You between 16 and 24";
+}
+```
+
 ### For loop
 ### While loop
 ### Function
