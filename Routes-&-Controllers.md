@@ -10,7 +10,7 @@ Routes are used mainly for two reasons:
 Route::get('/home', 'HomeController@getHomePage');
 Route::get('/users/all', 'UserController@getAllUsers');
 Route::get('/users/specific/{user}', 'UserController@getSpecificUser'); //user is type-hinted
-Route::post('/users/new', 'UserController@createUser');
+Route::post('/users/new', 'UserController@createUser'); //expects request data to be sent (see VueJS requests)
 .
 .
 .
@@ -62,8 +62,30 @@ http://mydomain.com/users/specific/4
 */
 class UserController extends Controller
 {
-    public function getSpecificUser(User $user)
+    public function getSpecificUser(User $user) //The user is automatically passed into the function
     {
+        return $user;
+    }
+}
+```
+**To handle request data**
+```php
+/*
+Inside UserController.php
+This function is triggered when the following route is accessed:
+http://mydomain.com/users/specific/4
+(the 4 is the id of the user)
+*/
+class UserController extends Controller
+{
+    public function createNewUser(Request $request)
+    {
+        $user = User::create([
+           'name'=>$request->name,
+           'surname'=>$request->surname,
+           'cell'=>$request->mobile_number
+        ]);
+
         return $user;
     }
 }
