@@ -126,9 +126,42 @@ else if($age < 25 && $age > 15)
 {
    echo "You between 16 and 24";
 }
+else //A final else statement is not needed. Depends on your scenario
+{
+    echo "You are 15 or younger";
+}
 ```
 
 ### For loop
+> Used to loop through items such as arrays
+```php
+$colors = ['Green','Orange','Yellow','Teal'];
+for($i = 0; $i < count($colors); $i++)
+{
+   echo $i . ': ' . $colors[$i];
+}
+/*
+ Result:
+   0: Green
+   1: Orange
+   2: Yellow
+   4: Teal
+*/
+```
+#### _Explained_
+The following sets a counter variable which will be used to access the index of an array:
+```php
+$i = 0;
+```
+The following tells the loop when to stop (i.e. when it has reached the count _length_ of the array):
+```php
+$i < count($colors);
+```
+After each iteration, increment the index counter ($i) by one:
+```php
+$i++; 
+```
+
 ### While loop
 ### Function
 ### Function with parameters
