@@ -12,7 +12,7 @@ Programming basics & Databases
 *  [Programming basics](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/3.-Programming-basics)
 *  [Databases](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/2.-MySQL-databases)
 
-### (Lesson 3)
+### (Lesson 3 & 4)
 Models and pulling data
 *  [Models](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/4.-Laravel-Models)
 *  [Controller functions](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/5.-Routes-&-Controllers)
