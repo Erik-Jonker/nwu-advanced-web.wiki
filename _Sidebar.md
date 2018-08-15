@@ -11,3 +11,8 @@ Routing
 Programming basics & Databases
 *  [Programming basics](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/3.-Programming-basics)
 *  [Databases](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/2.-MySQL-databases)
+
+### (Lesson 3)
+Models and pulling data
+*  [Models]()
+*  [Controller functions](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/5.-Routes-&-Controllers)
