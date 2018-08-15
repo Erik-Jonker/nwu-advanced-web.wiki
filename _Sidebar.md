@@ -14,5 +14,5 @@ Programming basics & Databases
 
 ### (Lesson 3)
 Models and pulling data
-*  [Models]()
+*  [Models](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/4.-Laravel-Models)
 *  [Controller functions](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/5.-Routes-&-Controllers)
