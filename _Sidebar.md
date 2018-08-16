@@ -4,7 +4,7 @@
 *  [Mac](https://github.com/Erik-Jonker/nwu-advanced-webdesign/wiki/1.-Installation#mac)
 
 ### Our code so far
-* [Code]()
+* [Code](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/Bookings-code)
 
 ### (Lesson 1)    
 Routing
