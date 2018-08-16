@@ -1,7 +1,8 @@
 # Our code so far
 
 ## Models
->Recap: a model represents a table in our database
+>Recap: a model represents a table in our database. To create a model: `php artisan make:model Modelame`
+
 ### Service.php
 ```php
 namespace App\Models;
@@ -83,4 +84,47 @@ class User extends Authenticatable
         return $this->hasMany(Booking::class,'userid');
     }
 }
+```
+
+## Controllers
+>Recap: it is located in `/app/Http/Controllers` . A controller tells the application "When to do what". It controls our application!   
+To create a new controller: `php artisan make:controller TestController`
+
+We created a test controller to first test out our code:
+
+```php
+<?php
+
+namespace App\Http\Controllers;
+
+use App\User;
+use Illuminate\Http\Request;
+
+class TestController extends Controller
+{
+  public function getUsers()
+  {
+    $users = User::all();
+    return $users;
+  }
+
+  public function getUser($userid)
+  {
+    $user = User::where('userid','=',$userid)->get();
+    return $user;
+  }
+}
+```
+
+## Web.php
+>Recap: it is located in `/routes`. This file manages our page URL routing and also calls functions in our Controllers when we need them
+
+```php
+//This will trigger our TestController function named 'getUsers()' to display a list of *all users*
+Route::get('/get/users', 'TestController@getUsers');
+
+//This will trigger our TestController function named 'getUser($userid)' to retrieve a *single user*
+//Remember that it now expects a userid to be passed in the URL, example:
+//bookings.test/get/user/1
+Route::get('/get/user/{userid}', 'TestController@getUser');
 ```
