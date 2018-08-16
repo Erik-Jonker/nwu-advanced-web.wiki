@@ -1,10 +1,12 @@
 # Our code so far
 
 ## Models
->Recap: a model represents a table in our database. To create a model: `php artisan make:model Modelame`
+>Recap: a model represents a table in our database.   
+To create a model: `php artisan make:model Modelame`
 
 ### Service.php
 ```php
+<?php
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
@@ -25,6 +27,7 @@ class Service extends Model
 ```
 ### Booking.php
 ```php
+<?php
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
@@ -51,6 +54,7 @@ class Booking extends Model
 ### User.php
 >Remember that User.php is not in `app/Models/` it is just in `app/` 
 ```php
+<?php
 namespace App;
 
 use App\Models\Booking;
