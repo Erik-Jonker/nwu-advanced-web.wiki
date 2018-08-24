@@ -1,5 +1,8 @@
 # Our code so far
 
+## Booking ERD
+![ERD](https://github.com/Erik-Jonker/nwu-advanced-web/blob/master/Selection_060.png)
+
 ## Models
 >Recap: a model represents a table in our database.   
 To create a model: `php artisan make:model Modelame`
