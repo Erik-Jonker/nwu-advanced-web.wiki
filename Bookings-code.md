@@ -117,6 +117,53 @@ class TestController extends Controller
     $user = User::where('userid','=',$userid)->get();
     return $user;
   }
+
+public function getData()
+    {
+//        $services = Service::where('slug','=','haircolor')
+//            ->with('bookings')
+//            ->get();
+//
+//        return $services;
+
+        $users = User::with('bookings')->get();
+        return $users;
+    }
+
+    public function insertData()
+    {
+        $service = Service::firstOrCreate([
+            'slug' => 'nails',
+            'description' => 'Nails',
+        ]);
+
+
+
+        return $service;
+    }
+
+    public function createBooking()
+    {
+        $service = Service::where('slug','=','extentions')
+            ->first();
+
+        $user = User::where('name','=','James Taylor')
+            ->first();
+
+        $booking = Booking::create([
+            'serviceid' => $service->serviceid,
+            'userid' => $user->userid,
+        ]);
+
+//        $newBooking = Booking::where('bookingid','=',$booking->bookingid)
+//            ->with('user')
+//            ->with('service')
+//            ->get();
+
+        $booking->load(['user','service']);
+
+        return $booking;
+    }
 }
 ```
 
