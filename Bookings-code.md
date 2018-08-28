@@ -184,6 +184,7 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
 ```
 
 ## app.blade.php
+```html
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
@@ -234,8 +235,10 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
     @endif
 </body>
 </html>
+```
 
 ## test.blade.php
+```html
 @extends('layouts.app')
 
 @section('vuecontent')
@@ -243,3 +246,4 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
     <test-component></test-component>
 
 @endsection
+```
