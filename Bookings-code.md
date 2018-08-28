@@ -234,3 +234,12 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
     @endif
 </body>
 </html>
+
+## test.blade.php
+@extends('layouts.app')
+
+@section('vuecontent')
+
+    <test-component></test-component>
+
+@endsection
