@@ -247,3 +247,42 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
 
 @endsection
 ```
+
+## TestComponent.vue
+```html
+<template>
+    <div>
+        Hello world
+    </div>
+</template>
+
+<script>
+    export default {
+        name: "TestComponent",
+        data(){
+            return {
+
+            }
+        },
+        methods:{
+            myMethod(){
+                console.log('MY METHOD RAN');
+            },
+            getData(){
+                this.$http.get('/data').then(
+                    (response)=>{
+                        console.log(response.body);
+                    },
+                    (error)=>{},
+                );
+            }
+
+        },
+        mounted(){
+            console.log('COMPONENT MOUNTED');
+
+            this.getData();
+        }
+    }
+</script>
+```
