@@ -269,6 +269,10 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
                 console.log('MY METHOD RAN');
             },
             getData(){
+
+                //MAKE SURE IN YOUR web.php FILE THERE IS A ROUTE '/data' AND THAT IT EXECUTES A CONTROLLER 
+                //FUNCTION THAT WORKS
+
                 this.$http.get('/data').then(
                     (response)=>{
                         console.log(response.body);
@@ -285,4 +289,34 @@ Route::get('/get/user/{userid}', 'TestController@getUser');
         }
     }
 </script>
+```
+
+## app.js
+> Add this code in the file
+
+```javascript
+Vue.component('test-component', require('./components/TestComponent'));
+```
+
+## bootstrap.js
+> Overwrite the content with this:
+
+```javascript
+window._ = require('lodash');
+window.Popper = require('popper.js').default;
+
+window.Vue = require('vue');
+
+try {
+    window.$ = window.jQuery = require('jquery');
+
+    require('bootstrap');
+} catch (e) {}
+
+//THIS PART IS WHAT WILL ALLOW US TO USE VUE-RESOURCE TO MAKE AJAX REQUESTS
+require('vue-resource');
+Vue.http.interceptors.push((request, next) => {
+    request.headers.set('X-CSRF-TOKEN', Laravel.csrfToken);
+    next();
+});
 ```
