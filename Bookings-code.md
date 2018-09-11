@@ -320,3 +320,69 @@ Vue.http.interceptors.push((request, next) => {
     next();
 });
 ```
+
+## TestComponent.vue
+```html
+<template>
+    <div>
+        <div class="container">
+            <input type="text" class="form-control" v-model="newItem">
+            <br>
+            <button class="btn btn-primary" v-on:click="addItem()">Add</button>
+            <br>
+            <br>
+            <label for="">List of users</label>
+            <ul>
+                <li v-for="(user, idx) in users">
+                    {{idx}}: {{user}} -
+                    <button class="btn btn-danger ml-5" @click="removeUser(idx)">Delete</button>
+                    <button class="btn btn-success ml-5" @click="editUser(idx)">Edit</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</template>
+```
+```javascript
+<script>
+    export default {
+        name: "TestComponent",
+        data() {
+            return {
+                users: ['Koos', 'Jan', 'Piet'],
+                newItem: '',
+            }
+        },
+        methods: {
+            addItem() {
+                this.users.push(this.newItem);
+                this.newItem = '';
+            },
+            removeUser(index) {
+                this.users.splice(index, 1);
+            },
+            editUser(index) {
+                this.users[index] = this.newItem;
+                this.newItem = '';
+            },
+            myMethod() {
+                console.log('MY METHOD RAN');
+            },
+            getData() {
+                // this.$http.get('/data').then(
+                //     (response)=>{
+                //         console.log(response.body);
+                //     },
+                //     (error)=>{},
+                // );
+            }
+
+        },
+        mounted() {
+            console.log('COMPONENT MOUNTED');
+
+            this.myMethod();
+        }
+    }
+</script>
+```
