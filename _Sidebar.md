@@ -5,6 +5,7 @@
 
 ### Our code so far
 * [Code](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/Bookings-code)
+* [Example vue page](https://github.com/Erik-Jonker/nwu-advanced-web/wiki/Example-vue-page-with-table)
 
 ### (Lesson 1)    
 Routing
